@@ -1,0 +1,16 @@
+{
+  "$schema": "https://typedoc.org/schema.json",
+  "entryPoints": [
+    "../../packages/core/src/index.ts",
+    "../../packages/image/src/index.ts",
+    "../../packages/template/src/index.ts",
+    "../../packages/browser/src/index.ts",
+    "../../packages/node/src/index.ts"
+  ],
+  "tsconfig": "tsconfig.json",
+  "out": "docs/api",
+  "name": "Universal PDF API",
+  "readme": "../../README.md",
+  "excludePrivate": true,
+  "excludeInternal": true
+}

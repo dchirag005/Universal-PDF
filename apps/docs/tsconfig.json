@@ -1,0 +1,19 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "noEmit": true
+  },
+  "include": [
+    "../../packages/core/src/**/*.ts",
+    "../../packages/image/src/**/*.ts",
+    "../../packages/template/src/**/*.ts",
+    "../../packages/browser/src/**/*.ts",
+    "../../packages/node/src/**/*.ts"
+  ],
+  "exclude": [
+    "**/*.test.ts",
+    "**/tests/**",
+    "**/*.integration.test.ts",
+    "**/*.e2e.test.ts"
+  ]
+}
